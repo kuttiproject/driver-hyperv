@@ -4,7 +4,7 @@ go 1.22
 
 require (
 	github.com/kuttiproject/drivercore v0.3.1
-	github.com/kuttiproject/workspace v0.4.0
+	github.com/kuttiproject/workspace v0.4.1
 )
 
 require (
@@ -13,7 +13,7 @@ require (
 )
 
 require (
-	github.com/kuttiproject/imagecore v0.1.1
+	github.com/kuttiproject/imagecore v0.1.2
 	github.com/kuttiproject/kuttilog v0.2.1
 	github.com/kuttiproject/sshclient v0.2.2
 )
